@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="274" viewBox="0 0 480 274">
+  <defs>
+    <g id="libro">
+      <path d="M0 94V7a4 4 0 0 1 4-4h18a3 3 0 0 1 3 3v88z"/>
+      <path d="M3 15h19M3 19h19M3 79h19M3 83h19"/>
+      <path d="M9 37h7v22H9z"/>
+    </g>
+    <g id="alto">
+      <path d="M0 94V5a4 4 0 0 1 4-4h12a3 3 0 0 1 3 3v90zM3 11h13M3 18h13M3 83h13"/>
+      <path d="m9.5 37 4 7-4 7-4-7z"/>
+    </g>
+    <g id="ancho">
+      <path d="M0 78V4a3 3 0 0 1 3-3h28a3 3 0 0 1 3 3v74zM3 10h28M3 67h28"/>
+      <path d="M11 31h12v16H11zM14 35h6m-6 4h6"/>
+    </g>
+    <g id="libreria">
+      <use href="#libro" x="8" y="0" fill="#243e39"/>
+      <use href="#alto" x="39" y="0" fill="#895138"/>
+      <use href="#ancho" x="64" y="16" fill="#9a6e39"/>
+      <use href="#libro" x="104" y="0" fill="#94543e"/>
+      <use href="#alto" x="143" y="2" transform="rotate(-8 143 96)" fill="#425947"/>
+      <path d="M185 93h57v-8h-57zm7-10h54v-9h-54zm-8-11h53v-8h-53z" fill="#845846"/>
+      <path d="M278 92q-3-36 8-59 9 24 7 59m-8-21q-23-7-25-27 19 3 25 27m3-10q3-22 19-27 2 14-19 27m-1 17q11-16 24-12-9 14-24 12M274 88h24l-4 11h-16z" fill="#41664c"/>
+      <use href="#ancho" x="325" y="16" fill="#96713f"/>
+      <use href="#libro" x="366" y="0" fill="#8b4d35"/>
+      <use href="#alto" x="399" y="0" fill="#31534c"/>
+      <use href="#libro" x="434" y="0" transform="rotate(7 434 94)" fill="#9a683a"/>
+      <path d="M0 98h480M0 104h480" stroke="#6c5037" stroke-width="2"/>
+    </g>
+  </defs>
+  <g opacity=".16" stroke="#725641" stroke-width="1.25" stroke-linejoin="round" stroke-linecap="round">
+    <use href="#libreria" transform="translate(0 23)"/>
+    <use href="#libreria" transform="translate(480 160) scale(-1 1)"/>
+  </g>
+</svg>
